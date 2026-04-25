@@ -1,0 +1,18 @@
+{
+  "name": "kompas-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Compass app for iPhone/Android using Capacitor + Cordova compass plugin",
+  "scripts": {
+    "copy": "npx cap copy",
+    "ios": "npx cap open ios",
+    "android": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/cli": "^6.1.2",
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/ios": "^6.1.2",
+    "cordova-plugin-device-orientation": "^2.0.1"
+  }
+}
