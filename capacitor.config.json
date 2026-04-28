@@ -2,7 +2,6 @@
   "appId": "cz.student.kompas",
   "appName": "Kompas",
   "webDir": "www",
-  "bundledWebRuntime": false,
   "plugins": {
     "SplashScreen": {
       "launchShowDuration": 0

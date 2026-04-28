@@ -4,7 +4,10 @@
   "private": true,
   "description": "Compass app for iPhone/Android using Capacitor + Cordova compass plugin",
   "scripts": {
-    "copy": "npx cap copy",
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "copy": "npm run build && npx cap copy",
     "ios": "npx cap open ios",
     "android": "npx cap open android"
   },
@@ -13,6 +16,11 @@
     "@capacitor/cli": "^6.1.2",
     "@capacitor/core": "^6.1.2",
     "@capacitor/ios": "^6.1.2",
-    "cordova-plugin-device-orientation": "^2.0.1"
+    "@ionic/react": "^8.8.4",
+    "@vitejs/plugin-react": "^6.0.1",
+    "cordova-plugin-device-orientation": "^2.0.1",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "vite": "^8.0.10"
   }
 }

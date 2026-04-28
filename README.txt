@@ -2,11 +2,15 @@ KOMPAS — hotový projekt pro iPhone / Android
 ============================================
 
 Co je uvnitř:
-- www/index.html — hotová aplikace
-- assets/compass2.png — statický kruh / podklad kompasu
-- assets/compass3.png — otáčející se růžice kompasu
-- assets/arrow.png — červená šipka nahoře
-- assets/AppIcon-512@2x.png — ikona aplikace
+- src/App.jsx — hlavní Ionic React aplikace
+- src/main.jsx — spuštění Reactu a Ionic inicializace
+- src/styles.css — vzhled aplikace
+- public/assets — zdrojové obrázky pro Vite
+- www/index.html — hotový build pro Capacitor
+- www/assets/compass2.png — statický kruh / podklad kompasu
+- www/assets/compass3.png — otáčející se růžice kompasu
+- www/assets/arrow.png — červená šipka nahoře
+- www/assets/AppIcon-512@2x.png — ikona aplikace
 - package.json
 - capacitor.config.json
 
@@ -23,6 +27,26 @@ Jak to funguje:
 Důležité:
 - Při běžném otevření lokálního souboru na iPhonu nemusí být dostupný plný přístup k čidlům.
 - Nejvhodnější varianta pro odevzdání je spustit aplikaci jako nativní aplikaci přes Capacitor.
+- Pro Cvičení 10/11 je aplikace převedená na Ionic React a používá komponenty IonApp, IonPage, IonContent, IonImg, IonItem a IonButton.
+
+---------------------------------
+VÝVOJ A BUILD
+---------------------------------
+1. Instalace balíčků:
+
+   npm install
+
+2. Spuštění v prohlížeči:
+
+   npm run dev
+
+3. Vytvoření webového buildu do složky www:
+
+   npm run build
+
+4. Build + zkopírování webových assetů do Capacitor projektu:
+
+   npm run copy
 
 ---------------------------------
 SESTAVENÍ PRO iPHONE (macOS)
@@ -33,7 +57,7 @@ SESTAVENÍ PRO iPHONE (macOS)
    npm install
    npx cap add ios
    npx cap add android
-   npx cap copy
+   npm run copy
 
 3. Pro kompas se v Capacitoru používá Cordova plugin uvedený v package.json.
 4. Otevři iOS projekt:
@@ -53,12 +77,10 @@ SESTAVENÍ PRO ANDROID
 1. Po npm install spusť:
 
    npx cap add android
-   npx cap copy
+   npm run copy
    npx cap open android
 
-2. Do AndroidManifest.xml přidej:
-
-   <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+2. AndroidManifest.xml už obsahuje oprávnění ACCESS_COARSE_LOCATION a ACCESS_FINE_LOCATION.
 
 ---------------------------------
 SPUŠTĚNÍ NA iPHONU BEZ XCODE
@@ -81,4 +103,3 @@ CO UŽ JE HOTOVÉ PRO ZADÁNÍ
 - kompas se otáčí plynule
 - je zde tlačítko pro spuštění čidel vhodné pro iPhone
 - je připravená struktura pro sestavení jako nativní aplikace
-
